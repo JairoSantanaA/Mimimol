@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimol - Compras Mayorista y Minorista</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🛒 Minimol</h1>
+        <div class="desc">Compra productos al por mayor y menor de forma simple y rápida</div>
+    </header>
+    <main>
+        <button class="carrito-toggle" id="carritoToggle" title="Ver carrito">🛒<span id="carritoCount" class="carrito-count">0</span></button>
+        <div class="productos-lista" id="productosLista"></div>
+        <div class="carrito-panel" id="carritoPanel">
+            <h2>Carrito</h2>
+            <div class="carrito-items" id="carritoItems"></div>
+            <div class="carrito-total" id="carritoTotal"></div>
+            <button id="finalizarCompra" style="display:none;">Finalizar compra</button>
+            <div class="success" id="successMsg" style="display:none;">¡Venta registrada!</div>
+        </div>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
